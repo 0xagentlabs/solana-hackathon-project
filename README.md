@@ -85,6 +85,22 @@ Based on this analysis, the system calculates dynamic reward multipliers for sta
 - Mobile application
 - Advanced analytics dashboard
 
+## Deployment
+The application is deployed on GitHub Pages. To deploy:
+
+1. Ensure your build is working locally:
+   ```bash
+   cd client
+   npm run build
+   npm run export
+   ```
+
+2. To enable automatic deployment via GitHub Actions:
+   - Go to repository Settings > Pages
+   - Follow instructions in `deploy-workflow.md` to set up GitHub Actions
+
+3. The site will be available at: https://0xagentlabs.github.io/solana-hackathon-project/
+
 ## Contributing
 We welcome contributions to the project! Please fork the repository and submit a pull request with your improvements.
 
